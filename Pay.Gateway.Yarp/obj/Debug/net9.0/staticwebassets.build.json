@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "YGWRDrmGs+hlhrbLuBRjN7INwN9GYFN8ylBw6b8A0tQ=",
+  "Source": "Pay.Gateway.Yarp",
+  "BasePath": "_content/Pay.Gateway.Yarp",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

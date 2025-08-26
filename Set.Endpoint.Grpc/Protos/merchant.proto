@@ -1,0 +1,18 @@
+﻿syntax = "proto3";
+
+option csharp_namespace = "Set.Endpoint.Grpc";
+
+package merchant;
+
+service Merchant{
+  rpc Register(RegisterRequest) returns (RegisterResponse);
+}
+
+message RegisterRequest{
+  string Name = 1;
+  string Email  = 2;
+  string PhoneNumber =3;
+}
+message RegisterResponse{
+  int64  Id  =1;
+}

@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option csharp_namespace = "Tr.Endpoint.Grpc";
+
+package transaction;
+
+
+service Transaction{
+  
+  rpc NewTransaction(NewTransactionReq) returns(NewTransactionRes);
+  
+}
+message  NewTransactionReq{
+  string Source = 1;
+  string Destination = 2;
+  double  Amount = 3;
+}
+message NewTransactionRes {
+  int64 Id = 1;
+}

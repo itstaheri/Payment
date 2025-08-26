@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "NzE6mGAluc0dWoTcusszoIwkNwLuYQT7ZANyCM+paEo=",
+  "Source": "Tr.Endpoint.Grpc",
+  "BasePath": "_content/Tr.Endpoint.Grpc",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

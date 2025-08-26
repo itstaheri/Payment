@@ -1,0 +1,17 @@
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\bin\Debug\net9.0\Tr.Application.deps.json
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\bin\Debug\net9.0\Tr.Application.dll
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\bin\Debug\net9.0\Tr.Application.pdb
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\bin\Debug\net9.0\SharedKernal.dll
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\bin\Debug\net9.0\Tr.Domain.dll
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\bin\Debug\net9.0\SharedKernal.pdb
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\bin\Debug\net9.0\Tr.Domain.pdb
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\obj\Debug\net9.0\Tr.Application.csproj.AssemblyReference.cache
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\obj\Debug\net9.0\Tr.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\obj\Debug\net9.0\Tr.Application.AssemblyInfoInputs.cache
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\obj\Debug\net9.0\Tr.Application.AssemblyInfo.cs
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\obj\Debug\net9.0\Tr.Application.csproj.CoreCompileInputs.cache
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\obj\Debug\net9.0\Tr.Appli.DED836FB.Up2Date
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\obj\Debug\net9.0\Tr.Application.dll
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\obj\Debug\net9.0\refint\Tr.Application.dll
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\obj\Debug\net9.0\Tr.Application.pdb
+C:\Users\dude\RiderProjects\PaySystem\Tr.Application\obj\Debug\net9.0\ref\Tr.Application.dll

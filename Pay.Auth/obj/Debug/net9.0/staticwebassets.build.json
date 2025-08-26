@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "/lFg0BJPGXlfuvDdAG2dyGvLwq+5/vsWZzG9Tf2tQJo=",
+  "Source": "Pay.Auth",
+  "BasePath": "_content/Pay.Auth",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

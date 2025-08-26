@@ -1,0 +1,11 @@
+C:\Users\dude\RiderProjects\PaySystem\SharedKernal\bin\Debug\net9.0\SharedKernal.deps.json
+C:\Users\dude\RiderProjects\PaySystem\SharedKernal\bin\Debug\net9.0\SharedKernal.dll
+C:\Users\dude\RiderProjects\PaySystem\SharedKernal\bin\Debug\net9.0\SharedKernal.pdb
+C:\Users\dude\RiderProjects\PaySystem\SharedKernal\obj\Debug\net9.0\SharedKernal.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dude\RiderProjects\PaySystem\SharedKernal\obj\Debug\net9.0\SharedKernal.AssemblyInfoInputs.cache
+C:\Users\dude\RiderProjects\PaySystem\SharedKernal\obj\Debug\net9.0\SharedKernal.AssemblyInfo.cs
+C:\Users\dude\RiderProjects\PaySystem\SharedKernal\obj\Debug\net9.0\SharedKernal.csproj.CoreCompileInputs.cache
+C:\Users\dude\RiderProjects\PaySystem\SharedKernal\obj\Debug\net9.0\SharedKernal.dll
+C:\Users\dude\RiderProjects\PaySystem\SharedKernal\obj\Debug\net9.0\refint\SharedKernal.dll
+C:\Users\dude\RiderProjects\PaySystem\SharedKernal\obj\Debug\net9.0\SharedKernal.pdb
+C:\Users\dude\RiderProjects\PaySystem\SharedKernal\obj\Debug\net9.0\ref\SharedKernal.dll
